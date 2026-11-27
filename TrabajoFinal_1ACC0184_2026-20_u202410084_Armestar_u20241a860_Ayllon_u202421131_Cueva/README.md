@@ -4,7 +4,7 @@ Trabajo final de Complejidad Algorítmica (1ACC0184, 2026-20), Caso 10.
 Compara Dijkstra y A* (heurística Manhattan) sobre un subgrafo de 1500 nodos del mapa brc000d_8_0 del repositorio Guards.
 
 ## Carpetas
-- `Dataset`: dataset_1500.json, su versión en Excel y el mapa original (`Mapa_original/`).
+- `Dataset`: `dataset_1500.json`, su versión en Excel y el mapa original (`Mapa_original/`).
 - `Codigo fuente/`: el código en Python.
 
 ## Cómo se usa (desde la carpeta `Codigo fuente`)
